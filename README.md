@@ -4,11 +4,12 @@
 [![rank](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/madinzgod/cat-crime-scene-wordless/rank.svg)](https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-cat-crime-scene-wordless-comedy-f642adae)
 [![reward](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/madinzgod/cat-crime-scene-wordless/reward.svg)](https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-cat-crime-scene-wordless-comedy-f642adae)
 
-A program that writes one square 1024x1024 wordless comic picture: a house
-cat sitting proudly beside an overturned flowerpot and spilled coffee,
-paw prints and soil everywhere, wearing the innocent look of a cat that
-did nothing. No caption, no lettering, no speech bubble — the mess is the
-evidence and the cat's smug face is the denial.
+A program that writes one square 1024x1024 wordless comic picture: a huge
+chubby grey cat sitting proudly center-frame wearing the uprooted plant
+as a wig, one soil-covered paw raised in an oath of innocence, a muddy
+paw print stamped on its belly, flanked by a shattered overturned
+flowerpot and a tipped coffee cup. No caption, no lettering, no speech
+bubble — the evidence convicts and the smug face denies.
 
 Entry for the make.fun bounty:
 https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae
